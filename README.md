@@ -84,10 +84,9 @@ Always happy to talk CV, DSA problems, or side projects. If you're building some
 
 ```
 BUG-001   Obfuscating the past Actions
-BUG-002   don't want to do anything
-BUG-003   Want to die
-BUG-004   2 AM writer
-BUG-005   Single
+BUG-002   Want to die
+BUG-003   2 AM writer
+BUG-004   Single
 STATUS    won't fix
 ```
 
